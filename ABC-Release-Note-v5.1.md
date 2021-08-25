@@ -17,19 +17,19 @@ The following requirements are addressed in this release:
 ABC Integration Requirements v.2.1.0 (Approved)
 
 
-**Database Service**
+> **Database Service**
 
 Provide descrition of the database service Version 1.10.2
 
-**Docker Service**
+> **Docker Service**
 
 Provide descrition of the micro service Version 1.10.2
 
-**Pager Service**
+> **Pager Service**
 
 Provide descrition of the micro service Version 1.10.2
 
-**Subscription Service**
+> **Subscription Service**
 
 Provide descrition of the micro service Version 1.10.2
 
