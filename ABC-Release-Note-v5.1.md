@@ -33,13 +33,20 @@ Provide descrition of the micro service Version 1.10.2
 
 Provide descrition of the micro service Version 1.10.2
 
+| Reference    | Found In Version   | Details                                          |
+| :---         | :---               | :---                                             |
+| MB-2333      | R14.2              | XYZ micro service failing to consume messages    |
+| MB-2334      | R14.3              | XYZ micro service failing to consume messages    |
+| MB-2335      | R14.4              | XYZ micro service failing to consume messages    |
+| MB-2336      | R14.5              | XYZ micro service failing to consume messages    |
+| git diff     | git diff           | git diff                                         |
 
 ***
 
 
 ### Known Limitations
 
-
+None
 ***
 
 ### Deliverables
