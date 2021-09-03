@@ -19,7 +19,7 @@ ABC Integration Requirements v.2.1.0 (Approved)
 
 > **Database Service**
 
-Provide descrition of the database service Version 1.10.2
+--Provide descrition of the database service Version 1.10.2
 
 > **Docker Service**
 
