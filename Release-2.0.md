@@ -19,7 +19,7 @@ ABC Integration Requirements v.2.1.0 (Approved)
 
 > **Database Service**
 
--Provide descrition of the database service Version 1.10.2
+Provide descrition of the database service Version 1.10.2
 
 > **Docker Service**
 
@@ -50,7 +50,18 @@ None
 ***
 
 ### Deliverables
+## Steps to run this script
+1. Copy text which you want to edit 
+2. Run WikiMarkup.py
+3. Modified text will automatically be copied to clipboard
 
+**_You may follow me and star this repo to contribute in my motivation for building more projects_**
+
+## TODO
+- [ ] Make some advancements like to edit any kind of script according to given instructions
+
+## Tip
+* You may modify this program to edit text like remove trailing spaces and many more
 
 ***
 
